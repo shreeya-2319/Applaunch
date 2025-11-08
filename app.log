@@ -1,0 +1,21 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.5)
+
+2025-11-08T19:20:20.984+05:30  INFO 24612 --- [           main] com.example.demo.AppLauncher             : Starting AppLauncher v0.0.1-SNAPSHOT using Java 17.0.14 with PID 24612 (C:\Users\anils\Applaunch\target\demo-0.0.1-SNAPSHOT.jar started by anils in C:\Users\anils\Applaunch)
+2025-11-08T19:20:21.024+05:30  INFO 24612 --- [           main] com.example.demo.AppLauncher             : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T19:20:22.391+05:30  INFO 24612 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-11-08T19:20:22.407+05:30  INFO 24612 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-08T19:20:22.407+05:30  INFO 24612 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.15]
+2025-11-08T19:20:22.543+05:30  INFO 24612 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-08T19:20:22.543+05:30  INFO 24612 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1440 ms
+2025-11-08T19:20:23.135+05:30  INFO 24612 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-11-08T19:20:23.191+05:30  INFO 24612 --- [           main] com.example.demo.AppLauncher             : Started AppLauncher in 2.867 seconds (process running for 3.517)
+2025-11-08T19:20:45.284+05:30  INFO 24612 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-08T19:20:45.284+05:30  INFO 24612 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-08T19:20:45.284+05:30  INFO 24612 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
